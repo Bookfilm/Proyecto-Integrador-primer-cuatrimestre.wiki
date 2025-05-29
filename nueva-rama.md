@@ -1,0 +1,1 @@
+Hoy 28/05/2025 el grupo 22 se volvio a reunir para dividir tareas y crear la rama "gabi" 
